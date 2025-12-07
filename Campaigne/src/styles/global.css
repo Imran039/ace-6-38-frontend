@@ -1,0 +1,202 @@
+/**
+ * Global Styles - Applies centralized colors throughout the application
+ */
+
+@import "./brand-vars.css";
+
+/* Ensure all icons are visible by default in dark theme */
+.MuiIcon-root {
+  color: var(--icon-primary, #ffffff) !important;
+}
+
+/* Fix icon colors in IconButton */
+.MuiIconButton-root .MuiIcon-root,
+.MuiIconButton-root .MuiSvgIcon-root {
+  color: var(--icon-primary, #ffffff) !important;
+}
+
+/* Fix Sidenav icons */
+.MuiDrawer-root .MuiIcon-root,
+.MuiDrawer-root .MuiSvgIcon-root {
+  color: var(--icon-primary, #ffffff) !important;
+}
+
+/* TextField and Input styling for dark theme */
+.MuiTextField-root .MuiInputBase-root {
+  color: var(--input-text, #ffffff) !important;
+  background-color: var(--input-bg, rgba(255, 255, 255, 0.05)) !important;
+  border-color: var(--input-border, rgba(255, 255, 255, 0.1)) !important;
+}
+
+/* Override white background for login page inputs */
+[data-login-page] .MuiInputBase-root,
+[data-login-page] .MuiInputBase-root * {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Override browser autofill styles */
+[data-login-page] .MuiInputBase-input:-webkit-autofill,
+[data-login-page] .MuiInputBase-input:-webkit-autofill:hover,
+[data-login-page] .MuiInputBase-input:-webkit-autofill:focus,
+[data-login-page] .MuiInputBase-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+  -webkit-text-fill-color: var(--text-primary, #ffffff) !important;
+  background-color: transparent !important;
+  background: transparent !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+[data-login-page] .MuiInputBase-root:-webkit-autofill,
+[data-login-page] .MuiInputBase-root:-webkit-autofill:hover,
+[data-login-page] .MuiInputBase-root:-webkit-autofill:focus,
+[data-login-page] .MuiInputBase-root:-webkit-autofill:active {
+  background-color: transparent !important;
+  background: transparent !important;
+  -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+}
+
+.MuiTextField-root .MuiInputBase-root:hover {
+  border-color: var(--input-border-focus, #5e72e4) !important;
+}
+
+.MuiTextField-root .MuiInputBase-root.Mui-focused {
+  border-color: var(--input-border-focus, #5e72e4) !important;
+}
+
+.MuiTextField-root .MuiInputBase-input::placeholder {
+  color: var(--input-placeholder, rgba(255, 255, 255, 0.5)) !important;
+  opacity: 1;
+}
+
+.MuiTextField-root .MuiInputLabel-root {
+  color: var(--text-secondary, rgba(255, 255, 255, 0.9)) !important;
+}
+
+.MuiTextField-root .MuiInputLabel-root.Mui-focused {
+  color: var(--input-border-focus, #5e72e4) !important;
+}
+
+/* Select/MenuItem styling */
+.MuiSelect-root {
+  color: var(--input-text, #ffffff) !important;
+}
+
+.MuiMenuItem-root {
+  color: var(--text-primary, #ffffff) !important;
+  background-color: var(--bg-card, rgba(255, 255, 255, 0.08)) !important;
+}
+
+.MuiMenuItem-root:hover {
+  background-color: var(--bg-hover, rgba(255, 255, 255, 0.1)) !important;
+}
+
+/* Table styling */
+.MuiTable-root {
+  table-layout: fixed !important;
+  width: 100% !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  color: var(--text-primary, #ffffff) !important;
+  background-color: var(--table-header-bg, rgba(255, 255, 255, 0.05)) !important;
+  font-weight: 600 !important;
+  vertical-align: middle !important;
+}
+
+.MuiTableBody-root .MuiTableCell-root {
+  color: var(--text-primary, #ffffff) !important;
+  border-color: var(--table-border, rgba(255, 255, 255, 0.1)) !important;
+  vertical-align: middle !important;
+}
+
+.MuiTableRow-root:hover {
+  background-color: var(--table-row-hover, rgba(255, 255, 255, 0.05)) !important;
+}
+
+/* Dialog styling */
+.MuiDialog-paper {
+  background-color: var(--bg-card, rgba(255, 255, 255, 0.08)) !important;
+  color: var(--text-primary, #ffffff) !important;
+  border: 1px solid var(--border-primary, rgba(255, 255, 255, 0.1)) !important;
+}
+
+.MuiDialogTitle-root {
+  color: var(--text-primary, #ffffff) !important;
+}
+
+.MuiDialogContentText-root {
+  color: var(--text-secondary, rgba(255, 255, 255, 0.9)) !important;
+}
+
+/* Switch/Toggle styling */
+.MuiSwitch-root .MuiSwitch-switchBase {
+  color: var(--text-muted, rgba(255, 255, 255, 0.7)) !important;
+}
+
+.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked {
+  color: var(--brand-1, #5e72e4) !important;
+}
+
+.MuiSwitch-root .MuiSwitch-track {
+  background-color: var(--bg-secondary, rgba(255, 255, 255, 0.05)) !important;
+}
+
+.MuiSwitch-root .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track {
+  background-color: var(--brand-1, #5e72e4) !important;
+}
+
+/* FormControlLabel styling */
+.MuiFormControlLabel-label {
+  color: var(--text-primary, #ffffff) !important;
+}
+
+/* Paper component styling */
+.MuiPaper-root {
+  background-color: var(--bg-card, rgba(255, 255, 255, 0.08)) !important;
+  color: var(--text-primary, #ffffff) !important;
+}
+
+/* Card component styling */
+.MuiCard-root {
+  background-color: var(--bg-card, rgba(255, 255, 255, 0.08)) !important;
+  color: var(--text-primary, #ffffff) !important;
+  border: 1px solid var(--border-primary, rgba(255, 255, 255, 0.1)) !important;
+}
+
+/* Breadcrumbs styling */
+.MuiBreadcrumbs-root {
+  color: var(--text-primary, #ffffff) !important;
+}
+
+.MuiBreadcrumbs-separator {
+  color: var(--text-muted, rgba(255, 255, 255, 0.7)) !important;
+}
+
+/* Ensure all ArgonTypography with default color uses white in dark theme */
+[data-theme="dark"] .MuiTypography-root {
+  color: var(--text-primary, #ffffff) !important;
+}
+
+/* IconButton styling */
+.MuiIconButton-root {
+  color: var(--icon-primary, #ffffff) !important;
+}
+
+.MuiIconButton-root:hover {
+  background-color: var(--bg-hover, rgba(255, 255, 255, 0.1)) !important;
+}
+
+/* CircularProgress styling */
+.MuiCircularProgress-root {
+  color: var(--icon-primary, #ffffff) !important;
+}
+
+/* LinearProgress styling */
+.MuiLinearProgress-root {
+  background-color: var(--bg-secondary, rgba(255, 255, 255, 0.05)) !important;
+}
+
+.MuiLinearProgress-bar {
+  background-color: var(--brand-1, #5e72e4) !important;
+}

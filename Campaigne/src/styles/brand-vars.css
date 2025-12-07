@@ -1,0 +1,86 @@
+/**
+ * Brand Color Variables - Centralized Color System
+ * 
+ * All colors used throughout the application are defined here.
+ * Use these variables consistently to maintain design consistency.
+ * 
+ * Usage: var(--color-name, #fallback-color)
+ */
+
+:root {
+  /* Primary Brand Colors */
+  --brand-1: #5e72e4;
+  --brand-2: #8392ab;
+  --accent: #11cdef;
+
+  /* Background Colors (Dark Theme) */
+  --bg-primary: #051139;
+  --bg-secondary: rgba(255, 255, 255, 0.05);
+  --bg-tertiary: rgba(255, 255, 255, 0.02);
+  --bg-card: rgba(255, 255, 255, 0.08);
+  --bg-hover: rgba(255, 255, 255, 0.1);
+
+  /* Text Colors (Dark Theme) */
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-muted: rgba(255, 255, 255, 0.7);
+  --text-disabled: rgba(255, 255, 255, 0.5);
+
+  /* Status Colors */
+  --success: #2dce89;
+  --warning: #fb6340;
+  --error: #f5365c;
+  --info: #11cdef;
+
+  /* Border Colors */
+  --border-primary: rgba(255, 255, 255, 0.1);
+  --border-secondary: rgba(255, 255, 255, 0.05);
+  --border-light: rgba(255, 255, 255, 0.2);
+
+  /* Icon Colors */
+  --icon-primary: #ffffff;
+  --icon-secondary: rgba(255, 255, 255, 0.8);
+  --icon-muted: rgba(255, 255, 255, 0.6);
+  --icon-brand: #5e72e4;
+  --icon-success: #2dce89;
+  --icon-error: #f5365c;
+  --icon-warning: #fb6340;
+
+  /* Overlay Colors (for video overlays) */
+  --overlay-bg: rgba(0, 0, 0, 0.5);
+  --overlay-opacity: 0.5;
+
+  /* Shadow Colors */
+  --shadow: rgba(0, 0, 0, 0.3);
+  --shadow-light: rgba(0, 0, 0, 0.1);
+
+  /* Button Colors */
+  --button-primary: #5e72e4;
+  --button-primary-hover: #4c63d2;
+  --button-secondary: rgba(255, 255, 255, 0.1);
+  --button-secondary-hover: rgba(255, 255, 255, 0.2);
+
+  /* Input Colors */
+  --input-bg: rgba(255, 255, 255, 0.05);
+  --input-border: rgba(255, 255, 255, 0.1);
+  --input-border-focus: #5e72e4;
+  --input-text: #ffffff;
+  --input-placeholder: rgba(255, 255, 255, 0.5);
+
+  /* Table Colors */
+  --table-header-bg: rgba(255, 255, 255, 0.05);
+  --table-row-bg: rgba(255, 255, 255, 0.02);
+  --table-row-hover: rgba(255, 255, 255, 0.05);
+  --table-border: rgba(255, 255, 255, 0.1);
+
+  /* Navbar Colors */
+  --navbar-bg: rgba(5, 17, 57, 0.8);
+  --navbar-text: #ffffff;
+  --navbar-icon: #ffffff;
+
+  /* Sidebar Colors */
+  --sidebar-bg: #051139;
+  --sidebar-text: #ffffff;
+  --sidebar-icon: #ffffff;
+  --sidebar-hover: rgba(255, 255, 255, 0.1);
+}
